@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            text-align: center;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background: #000;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 50px;
+            align-items: center;
+        }
+
+        nav .links span {
+            margin-left: 20px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to bottom right, #008080, #2c3e50);
+            color: white;
+            padding: 60px 20px;
+        }
+
+        .hero img {
+            width: 250px;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 28px;
+        }
+
+        .hero h1 span {
+            color: #f1c40f;
+        }
+
+        .hero p {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .btn-cv {
+            background: #f1c40f;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Sections Styling */
+        section {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .grid {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Skills & Projects Cards */
+        .skill-box,
+        .project-box {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .project-box {
+            min-width: 250px;
+        }
+
+        .project-box h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .project-box p {
+            font-size: 12px;
+        }
+
+        /* Contact Form */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        input,
+        textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .btn-send {
+            background: #f1c40f;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            color: white;
+            padding: 20px;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h3>MyPortfolio</h3>
+        <div class="links">
+            <span>Home</span><span>About</span><span>Skills</span><span>Projects</span><span>Contact</span>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <img src="https://via.placeholder.com/250x150" alt="Profile Graphic">
+        <h1>Hello, I'm <span>Developer</span></h1>
+        <p>Frontend Developer | HTML & CSS</p>
+        <button class="btn-cv">Download CV</button>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate frontend developer who has completed HTML and CSS. I love building responsive and clean UI
+            designs.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="grid">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS3</div>
+            <div class="skill-box">JS</div>
+            <div class="skill-box">React.js</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="project-box">
+                <h3>Portfolio Website</h3>
+                <p>Responsive portfolio using HTML & CSS.</p>
+            </div>
+            <div class="project-box">
+                <h3>Landing Page</h3>
+                <p>Modern landing page design.</p>
+            </div>
+            <div class="project-box">
+                <h3>Image Gallery</h3>
+                <p>Grid-based image gallery.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message" rows="4"></textarea>
+            <button type="submit" class="btn-send">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2026 MyPortfolio. All Rights Reserved.
+    </footer>
+
+</body>
+
+</html>
